@@ -1,0 +1,626 @@
+[
+  {
+    "id": "code-generation-gh-moatless-tools",
+    "name": "moatless-tools",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "GitHub repo implementing code-generation",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/aorwall/moatless-tools",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 82/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-formbuilder",
+    "name": "FormBuilder",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "UI based codegen tool to easily create Beautiful and Type safe @shadcn/ui forms (Next.js, Vue, Svelte)",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/KryptXBSA/FormBuilder",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 61/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-swaggermeqa",
+    "name": "swagger_meqa",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Auto generate and run tests using swagger/OpenAPI spec, no coding needed",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/meqaio/swagger_meqa",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 56/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-sgi-bench",
+    "name": "SGI-Bench",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Probing Scientific General Intelligence of LLMs with Scientist-Aligned Workflows",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/InternScience/SGI-Bench",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 70/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-gpt-engineer",
+    "name": "gpt-engineer",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "CLI platform to experiment with codegen. Precursor to: https://lovable.dev",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/AntonOsika/gpt-engineer",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 70/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-tabby",
+    "name": "tabby",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Self-hosted AI coding assistant",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/TabbyML/tabby",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 82/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-gpt-pilot",
+    "name": "gpt-pilot",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The first real AI developer",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Pythagora-io/gpt-pilot",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 81/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-wire",
+    "name": "wire",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Compile-time Dependency Injection for Go",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/google/wire",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 70/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-graphql-code-generat",
+    "name": "graphql-code-generator",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins. ",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/dotansimha/graphql-code-generator",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-gqlgen",
+    "name": "gqlgen",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "go generate based graphql server library",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/99designs/gqlgen",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-sourcery",
+    "name": "Sourcery",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Meta-programming for Swift, stop writing boilerplate code.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/krzysztofzablocki/Sourcery",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 89/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-nswag",
+    "name": "NSwag",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The Swagger/OpenAPI toolchain for .NET, ASP.NET Core and TypeScript. ",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/RicoSuter/NSwag",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-orval",
+    "name": "orval",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "orval is able to generate client with appropriate type-signatures (TypeScript) from any valid OpenAPI v3 or Swagger v2 specification, either in yaml or json formats. \ud83c\udf7a",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/orval-labs/orval",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-hey-api",
+    "name": "hey-api",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "\ud83d\udc68\u200d\ud83d\ude80 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/hey-api/hey-api",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-rust-bindgen",
+    "name": "rust-bindgen",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Automatically generates Rust FFI bindings to C (and some C++) libraries.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/rust-lang/rust-bindgen",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-cli-printing-press",
+    "name": "cli-printing-press",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI \u2014 designed for AI agents first, with SQLite sync, offline search, and compound",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/mvanhorn/cli-printing-press",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-zydis",
+    "name": "zydis",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Fast and lightweight x86/x86-64 disassembler and code generation library",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/zyantific/zydis",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-adrenaline",
+    "name": "adrenaline",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Chat with (and visualize) your codebase",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/shobrook/adrenaline",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 69/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-openapi-typescript-c",
+    "name": "openapi-typescript-codegen",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "NodeJS library that generates Typescript or Javascript clients based on the OpenAPI specification",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/ferdikoomen/openapi-typescript-codegen",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-inkwell",
+    "name": "inkwell",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "It's a New Kind of Wrapper for Exposing LLVM (Safely)",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/TheDan64/inkwell",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 89/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-cranelift",
+    "name": "cranelift",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Cranelift code generator",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/bytecodealliance/cranelift",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 68/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-moq",
+    "name": "moq",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Interface mocking tool for go generate",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/matryer/moq",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 85/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-ogen",
+    "name": "ogen",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "OpenAPI v3 code generator for go",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/ogen-go/ogen",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 88/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  },
+  {
+    "id": "code-generation-gh-graphql-zeus",
+    "name": "graphql-zeus",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "GraphQL client and GraphQL code generator with GraphQL autocomplete library generation \u26a1\u26a1\u26a1 for browser,nodejs and react native ( apollo compatible ) ",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/graphql-editor/graphql-zeus",
+        "evaluator": "gaiabot",
+        "date": "2026-12-04",
+        "notes": "Auto-discovered from github. Evidence score: 74/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "version": "0.1.0"
+  }
+]
