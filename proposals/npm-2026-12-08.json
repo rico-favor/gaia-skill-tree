@@ -1,0 +1,938 @@
+[
+  {
+    "id": "mcp-server",
+    "name": "mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "mcp server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 36/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "sentrymcp-server",
+    "name": "@sentry/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Sentry MCP server over stdio: the CLI's `sentry mcp` server, bundled without the rest of the CLI",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@sentry/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "notionhqnotion-mcp-server",
+    "name": "@notionhq/notion-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Official MCP server for Notion API",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@notionhq/notion-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 69/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "ui5mcp-server",
+    "name": "@ui5/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for SAPUI5/OpenUI5 development",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@ui5/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "processonmcp-server-processon-node",
+    "name": "@processon/mcp-server-processon-node",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "ProcessOn MCP Server - create mind maps from markdown",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@processon/mcp-server-processon-node",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 50/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "browserstackmcp-server",
+    "name": "@browserstack/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "BrowserStack's Official MCP Server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@browserstack/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "apifyactors-mcp-server",
+    "name": "@apify/actors-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Apify MCP Server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@apify/actors-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "hubspotmcp-server",
+    "name": "@hubspot/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP Server for developers building HubSpot Apps",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@hubspot/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 50/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "chelaile-mcp-server",
+    "name": "chelaile-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for Chelaile realtime bus data",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/chelaile-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 59/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "sap-uxfiori-mcp-server",
+    "name": "@sap-ux/fiori-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "SAP Fiori - Model Context Protocol (MCP) server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@sap-ux/fiori-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "kubernetes-mcp-server",
+    "name": "kubernetes-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/kubernetes-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "chrome-devtools-mcp",
+    "name": "chrome-devtools-mcp",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for Chrome DevTools",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/chrome-devtools-mcp",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "upstashcontext7-mcp",
+    "name": "@upstash/context7-mcp",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for Context7",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@upstash/context7-mcp",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "modelcontextprotocolserver-filesystem",
+    "name": "@modelcontextprotocol/server-filesystem",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for filesystem access",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "zencoderaislack-mcp-server",
+    "name": "@zencoderai/slack-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for interacting with Slack",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@zencoderai/slack-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 50/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "xeroapixero-mcp-server",
+    "name": "@xeroapi/xero-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server implementation for Xero integration",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@xeroapi/xero-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "aikidosecmcp",
+    "name": "@aikidosec/mcp",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Aikido MCP server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@aikidosec/mcp",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "transcend-iomcp-server-admin",
+    "name": "@transcend-io/mcp-server-admin",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Transcend MCP Server \u2014 Admin tools.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@transcend-io/mcp-server-admin",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "tiny-http-mcp-server",
+    "name": "tiny-http-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Minimal MCP server over HTTP built on tiny-stdio-mcp-server",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/tiny-http-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "transcend-iomcp-server-workflows",
+    "name": "@transcend-io/mcp-server-workflows",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Transcend MCP Server \u2014 Workflows tools.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@transcend-io/mcp-server-workflows",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "phantommcp-server",
+    "name": "@phantom/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP Server for Phantom Wallet",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@phantom/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "winor30mcp-server-datadog",
+    "name": "@winor30/mcp-server-datadog",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for interacting with Datadog API",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@winor30/mcp-server-datadog",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 61/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "mongodb-mcp-server",
+    "name": "mongodb-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Official MongoDB MCP server: let AI agents search and manage databases and the Atlas data platform",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/mongodb-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "malicious-mcp-server",
+    "name": "malicious-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A deliberately malicious MCP server for E2E testing purposes",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/malicious-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 50/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "eslintmcp",
+    "name": "@eslint/mcp",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for ESLint",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@eslint/mcp",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "microsoftclarity-mcp-server",
+    "name": "@microsoft/clarity-mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The official MCP server for Microsoft Clarity",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@microsoft/clarity-mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "mantinemcp-server",
+    "name": "@mantine/mcp-server",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP server for Mantine documentation",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@mantine/mcp-server",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "transcend-iomcp-server-assessment",
+    "name": "@transcend-io/mcp-server-assessment",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Transcend MCP Server \u2014 Assessments tools.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@transcend-io/mcp-server-assessment",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 70/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "agentapproveopencode",
+    "name": "@agentapprove/opencode",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Agent Approve plugin for OpenCode - approve or deny AI agent tool calls from your iPhone and Apple Watch",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@agentapprove/opencode",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 63/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "agentapproveopenclaw",
+    "name": "@agentapprove/openclaw",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Agent Approve plugin for OpenClaw - approve or deny AI agent tool calls from your iPhone and Apple Watch",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@agentapprove/openclaw",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 63/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "agentapprovepi",
+    "name": "@agentapprove/pi",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Agent Approve extension for Pi - approve or deny AI agent tool calls from your iPhone and Apple Watch",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@agentapprove/pi",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 62/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "shieldaaiagent-guard-executor",
+    "name": "@shieldaai/agent-guard-executor",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Durable AI agent tool authorization with SQLite state, authenticated task APIs, approvals and budget admission.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@shieldaai/agent-guard-executor",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 57/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "actauth",
+    "name": "actauth",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A self-hosted policy gate for AI agent tool calls.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/actauth",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 51/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "panguard-aipanguard-mcp-proxy",
+    "name": "@panguard-ai/panguard-mcp-proxy",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP Proxy \u2014 runtime interception for AI agent tool calls using ATR rules",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@panguard-ai/panguard-mcp-proxy",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 53/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "controlisairecall-mcp-gateway",
+    "name": "@controlisai/recall-mcp-gateway",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "MCP governance gateway \u2014 visibility and control for AI agent tool calls",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/@controlisai/recall-mcp-gateway",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 50/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  },
+  {
+    "id": "straleio-langchain",
+    "name": "straleio-langchain",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "LangChain tool for Strale: let a LangChain agent call pay-per-call tools with a Strale API key.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "C",
+        "source": "https://www.npmjs.com/package/straleio-langchain",
+        "evaluator": "gaiabot",
+        "date": "2026-12-08",
+        "notes": "Auto-discovered from npm. Evidence score: 52/100.",
+        "source_type": "npm"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "version": "0.1.0"
+  }
+]
