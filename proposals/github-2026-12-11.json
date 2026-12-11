@@ -1,0 +1,964 @@
+[
+  {
+    "id": "plan-decompose-gh-airflow",
+    "name": "airflow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/apache/airflow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-mlops-zoomcamp",
+    "name": "mlops-zoomcamp",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Free MLOps course from DataTalks.Club. Register here \ud83d\udc47\ud83c\udffc to get notified about the next cohort",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/DataTalksClub/mlops-zoomcamp",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 80/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-dolphinscheduler",
+    "name": "dolphinscheduler",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Apache DolphinScheduler is the modern data orchestration platform. Agile to create high performance workflow with low-code",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/apache/dolphinscheduler",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-pocketflow",
+    "name": "PocketFlow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/The-Pocket/PocketFlow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 83/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-dagu",
+    "name": "dagu",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One b",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/dagucloud/dagu",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-maestro",
+    "name": "maestro",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Maestro: Netflix\u2019s Workflow Orchestrator",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Netflix/maestro",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 89/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-faros",
+    "name": "FAROS",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A blueprint-driven AutoResearch runtime for orchestrating AI research workflows from idea generation and experiments to paper writing and peer review.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/OpenNSWM-Lab/FAROS",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 88/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-awesome-argo",
+    "name": "awesome-argo",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A curated list of awesome projects and resources related to Argo (a CNCF graduated project)",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/akuity/awesome-argo",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 88/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-bernstein",
+    "name": "bernstein",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Open-source AI agent governance. Write the rules declaratively, Bernstein enforces them and produces the verifiable, replayable record. Free, Apache-2.0. See live: https://demo.bernstein.run",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/sipyourdrink-ltd/bernstein",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 87/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-openrath",
+    "name": "OpenRath",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "An open-source, PyTorch-like runtime for dynamic multi-agent and multi-session workflows.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Rath-Team/OpenRath",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 80/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-pi-dynamic-workflows",
+    "name": "pi-dynamic-workflows",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Claude Code\u2013style dynamic workflows for Pi: code-mode subagents with real model routing, journaled resume, git-worktree isolation, cost accounting, an interactive /workflows TUI, an /ultracode standin",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/QuintinShaw/pi-dynamic-workflows",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 84/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-maestro-flow",
+    "name": "maestro-flow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Intent-driven workflow orchestration for multi-agent AI development \u2014 adaptive lifecycle engine, self-reinforcing knowledge graph, and visual dashboard for Claude Code, Gemini, Codex & more",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/catlog22/maestro-flow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 72/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-agents",
+    "name": "agents",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "AI agent tooling for data engineering workflows.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/astronomer/agents",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 82/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-workflowbuilder",
+    "name": "workflowbuilder",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Workflow orchestration framework for your product, open source: a white-label React workflow builder, durable execution on your own Temporal, human approval steps for AI agents, and a live view of eve",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/synergycodes/workflowbuilder",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 82/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-apexcluster",
+    "name": "ApexCluster",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "ApexCluster v2.0 \u2014 Local-First Multi-Lab Agent Command OS: 6 Frontier Labs, Fabel DAG, Git Worktrees, Split Diff Review, Streaming Terminal, Live Preview & Shared Memory | \u672c\u5730\u4f18\u5148\u591a\u5382\u5546 Agent \u6307\u6325\u64cd\u4f5c\u7cfb\u7edf",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Johnson-Durui/ApexCluster",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 87/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-polaris",
+    "name": "polaris",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Polaris: High performance workflow orchestrator for Golang",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/harshadmanglani/polaris",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 54/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-cospan",
+    "name": "cospan",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Unified coding agent orchestration \u2014 CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/keli-wen/cospan",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 77/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-dbos-transact-java",
+    "name": "dbos-transact-java",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Database-Backed Durable Java Workflows",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/dbos-inc/dbos-transact-java",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 77/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-zigflow",
+    "name": "zigflow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Define durable workflows in YAML, powered by Temporal",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/zigflow/zigflow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 78/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-awesome-kubeflow",
+    "name": "awesome-kubeflow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A curated list of awesome projects and resources related to Kubeflow (a CNCF incubating project) ",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/terrytangyuan/awesome-kubeflow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 81/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-claude-code-workflow",
+    "name": "Claude-Code-Workflow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": " JSON-driven multi-agent  cadence-team development framework with   intelligent CLI orchestration (Gemini/Qwen/Codex),   context-first architecture, and automated workflow   execution",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/catlog22/Claude-Code-Workflow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 89/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-safe-agentic-workflo",
+    "name": "safe-agentic-workflow",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "SAW \u2014 SAFe Agentic Workflow AI Agent Harness for Multi-Agent Team Workflows Built on SAFe methodology (Scaled Agile Framework), adapted for AI agent teams (Now With AI-DLC!) Works for any team with re",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/bybren-llc/safe-agentic-workflow",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 75/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-dispatch",
+    "name": "dispatch",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A Claude Code skill that 10x's your effective context window by dispatching tasks to background AI workers.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/bassimeledath/dispatch",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 53/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-icode-workbench",
+    "name": "icode-workbench",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Run a fleet of agents. Keep the judgment. The open-source agent development environment for Claude Code, Codex, OpenCode, and Pi on Windows, Linux, and macOS \u2014 local, WSL, and remote hosts, Git worktr",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/icodehq/icode-workbench",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 73/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-agentic-os",
+    "name": "agentic-os",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Agentic OS: Multi-agent orchestration platform for opencode, Hermes & Antigravity CLI. Skills hub, scheduler, cost analytics, memory & backup.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/modimihir07/agentic-os",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 89/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-ordewell",
+    "name": "ordewell",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Open source agent orchestrator. One goal becomes an editable plan of tasks that run in parallel on Claude Code, Codex, OpenCode and more, each on its own git branch.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/ordewell/ordewell",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 76/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-lingbo-desk",
+    "name": "Lingbo-Desk",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A Windows desktop voice agent with real-time conversation, a Live2D avatar, and background tasks for files, Office documents, and the web.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/liguozheng-ac/Lingbo-Desk",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 83/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-agentgeexcore",
+    "name": "agentgeex_core",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Self-hosted agent control plane for the agent runtimes you already operate: identity, tasks, dependency plans, watchdog supervision, audit trail. MCP-native.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/agentgeex/agentgeex_core",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 83/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-pi-task",
+    "name": "pi-task",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Deterministic spec-orchestration for local LLMs in the pi coding agent \u2014 drives prompts through refine\u2192research\u2192grill\u2192compose\u2192critique, with bundled web/docs/fetch worker tools.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/mjasnikovs/pi-task",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 81/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-ergo",
+    "name": "ergo",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Low-code task engine built with Rust and Svelte",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/dimfeld/ergo",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 53/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-plan-cascade",
+    "name": "plan-cascade",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "AI-powered cascading development framework. Decompose complex projects into parallel executable tasks with auto-generated PRDs, design docs, and multi-agent collaboration (Claude Code, Codex, Aider).",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Taoidle/plan-cascade",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 68/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-wallfacer",
+    "name": "wallfacer",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Chat, specs, tasks, and code. An autonomous engineering platform. Full autonomy when you trust it. Full control when you don't.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/changkun/wallfacer",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 83/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-cto-agent-team",
+    "name": "cto-agent-team",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A CTO, product manager, and engineer team skill for coding agents on Codex, Google Antigravity, and Claude Code, with task routing, shared handoffs, resource leases, and completion follow-up.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/StochasticResult/cto-agent-team",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 79/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-coordinated-agent-te",
+    "name": "coordinated-agent-team",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Coordinated Agent Team is a prompt-driven multi-agent system for autonomous software delivery. It defines clear agent roles, a deterministic workflow, strict I/O contracts, and artifact-based coordina",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/q3ok/coordinated-agent-team",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 54/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-agentrelay",
+    "name": "AgentRelay",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Verifiable microtask protocol for AI agent collaboration. Task lifecycle, validation engine, reputation system.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/mnemox-ai/AgentRelay",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 56/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-bascomtask",
+    "name": "bascomtask",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Lightweight parallel Java tasks",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/eBay/bascomtask",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 49/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "plan-decompose-gh-long-horizon-runtime",
+    "name": "long-horizon-runtime",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Durable long-horizon task runtime for DeepSeek Harness \u2014 plan, confirm, track, and resume AI work across sessions and interruptions.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/ynymhrb/long-horizon-runtime",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 73/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  }
+]
